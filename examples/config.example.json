@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {
+      "scalingMode": 0
+    },
+    {
+      "name": "Example Game",
+      "packaged": false,
+      "pathRule": "C:\\Games\\Example\\Game.exe",
+      "classNameRule": "ExampleWindowClass",
+      "scalingMode": 0
+    }
+  ]
+}
