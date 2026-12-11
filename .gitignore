@@ -1,0 +1,16 @@
+# Personal runtime state
+/settings.json
+/config.json
+/assets/
+/data/
+/error.log
+# Generated binaries and test output
+*.exe
+*.pdb
+*.zip
+/dist/
+/tests/output/
+/tests/isolated-runtime/
+/tests/live-ui/
+/tests/*.log
+/tests/package-*/
